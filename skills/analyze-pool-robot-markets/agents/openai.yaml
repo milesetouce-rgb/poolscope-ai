@@ -1,0 +1,4 @@
+interface:
+  display_name: "PoolScope AI"
+  short_description: "Analyze global pool robot markets with traceable evidence"
+  default_prompt: "Use $analyze-pool-robot-markets to analyze public pool robot market data and produce evidence-backed product and bilingual marketing recommendations."
